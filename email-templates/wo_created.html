@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Work Order Created</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        .content {
+            padding: 30px;
+        }
+        .notification-box {
+            background-color: #dbeafe;
+            border-left: 4px solid #3b82f6;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .wo-details {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        .detail-row {
+            display: flex;
+            padding: 8px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+        .detail-label {
+            font-weight: bold;
+            width: 150px;
+            color: #666;
+        }
+        .detail-value {
+            flex: 1;
+            color: #333;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background-color: #3b82f6;
+            color: white;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        .footer {
+            background-color: #f4f4f4;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+        }
+        .info-icon {
+            font-size: 48px;
+            color: #3b82f6;
+            text-align: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <h1>📋 New Work Order Created</h1>
+        </div>
+        
+        <div class="content">
+            <div class="info-icon">📄</div>
+            
+            <p>Dear <strong>{{user_name}}</strong>,</p>
+            
+            <div class="notification-box">
+                A new Work Order has been created and assigned to you. Please review and take necessary action.
+            </div>
+            
+            <div class="wo-details">
+                <h3 style="margin-top: 0;">Work Order Details</h3>
+                <div class="detail-row">
+                    <div class="detail-label">WO Number:</div>
+                    <div class="detail-value"><strong>{{wo_number}}</strong></div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Project:</div>
+                    <div class="detail-value">{{project_name}}</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Description:</div>
+                    <div class="detail-value">{{wo_description}}</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Created By:</div>
+                    <div class="detail-value">{{created_by}}</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Created Date:</div>
+                    <div class="detail-value">{{created_date}}</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Due Date:</div>
+                    <div class="detail-value">{{due_date}}</div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-label">Status:</div>
+                    <div class="detail-value"><span class="status-badge">{{status}}</span></div>
+                </div>
+            </div>
+            
+            <p style="text-align: center;">
+                <a href="{{wo_url}}" class="btn">View Work Order</a>
+            </p>
+            
+            <p style="margin-top: 30px; color: #666; font-size: 14px;">
+                <strong>Required Actions:</strong><br>
+                • Review work order details<br>
+                • Accept or reject the work order<br>
+                • Plan your resources and timeline<br>
+                • Start work upon acceptance
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p>This is an automated notification from PTMS System.</p>
+            <p>Please do not reply to this email.</p>
+            <p>&copy; 2026 PTMS. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

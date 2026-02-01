@@ -1,0 +1,33 @@
+{
+    "name": "trisindopanji/email-notification-system",
+    "description": "Flexible email notification system for CodeIgniter 4 with separate templates, role-based settings, and easy customization",
+    "keywords": [
+        "codeigniter4",
+        "email",
+        "notification",
+        "smtp",
+        "email-templates",
+        "notification-system",
+        "php"
+    ],
+    "homepage": "https://github.com/trisindopanji/email-notification-system",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Panji R. Trisindo",
+            "email": "panji.trisindo@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/trisindopanji/email-notification-system/issues",
+        "source": "https://github.com/trisindopanji/email-notification-system"
+    },
+    "require": {
+        "php": "^8.0",
+        "codeigniter4/framework": "^4.0"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
